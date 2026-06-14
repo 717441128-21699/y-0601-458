@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useAppStore } from '@/store';
 import DataTable from '@/components/ui/DataTable';
-import { Plus, UserCheck, AlertTriangle, CreditCard, Edit, Eye, DollarSign, Clock, Crown } from 'lucide-react';
+import { Plus, UserCheck, AlertTriangle, CreditCard, Edit, Eye, DollarSign, Clock, Star } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import type { Member } from '../../shared/types';
 
@@ -75,7 +75,7 @@ export default function Members() {
           <div>
             <p className="text-ivory font-medium flex items-center gap-2">
               {member.name}
-              {member.level === 'professional' && <Crown className="w-4 h-4 text-accent" />}
+              {member.level === 'professional' && <Star className="w-4 h-4 text-accent" />}
             </p>
             <p className="text-ivory/60 text-sm">{member.phone}</p>
           </div>

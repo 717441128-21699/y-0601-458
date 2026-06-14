@@ -1,7 +1,7 @@
 import { NavLink } from 'react-router-dom';
 import {
   LayoutDashboard,
-  Horse,
+  CircleDot,
   Users,
   CalendarDays,
   Package,
@@ -18,7 +18,7 @@ import { cn } from '@/lib/utils';
 
 const navItems = [
   { id: 'dashboard', label: '总览仪表盘', icon: LayoutDashboard, path: '/' },
-  { id: 'horses', label: '马匹健康档案', icon: Horse, path: '/horses' },
+  { id: 'horses', label: '马匹健康档案', icon: CircleDot, path: '/horses' },
   { id: 'coaches', label: '教练排班管理', icon: Users, path: '/coaches' },
   { id: 'bookings', label: '课程预约系统', icon: CalendarDays, path: '/bookings' },
   { id: 'inventory', label: '马具装备库存', icon: Package, path: '/inventory' },
@@ -42,7 +42,7 @@ export default function Sidebar() {
         {!isSidebarCollapsed && (
           <div className="flex items-center gap-2">
             <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center">
-              <Horse className="w-6 h-6 text-accent" />
+              <CircleDot className="w-6 h-6 text-accent" />
             </div>
             <div>
               <h1 className="text-ivory font-bold text-lg tracking-wide" style={{ fontFamily: 'Playfair Display, serif' }}>
@@ -55,7 +55,7 @@ export default function Sidebar() {
         {isSidebarCollapsed && (
           <div className="w-full flex justify-center">
             <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center">
-              <Horse className="w-6 h-6 text-accent" />
+              <CircleDot className="w-6 h-6 text-accent" />
             </div>
           </div>
         )}
